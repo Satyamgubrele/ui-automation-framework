@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="tests.PlaywrightTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-09-20T11:02:35" hostname="LAPTOP-99F42HPN" time="1.552">
+  <properties/>
+  <testcase name="openGoogle" classname="tests.PlaywrightTest" time="1.552"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
